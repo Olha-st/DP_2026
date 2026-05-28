@@ -1,0 +1,103 @@
+/* Загальний шрифт та колір тексту для всіх елементів */
+QWidget {
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-size: 14px;
+    color: #333333;
+}
+
+/* ========================================= */
+/* ПОЛЯ ВВОДУ, ВИПАДАЮЧІ СПИСКИ, ДАТИ        */
+/* ========================================= */
+QLineEdit, QComboBox, QDateEdit {
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    padding: 6px 10px;
+    background-color: #ffffff;
+    min-height: 20px;
+}
+
+QLineEdit:focus, QComboBox:focus, QDateEdit:focus {
+    border: 1px solid #4da6ff;
+    background-color: #f4faff;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 25px;
+}
+
+/* ========================================= */
+/* ТАБЛИЦІ                                   */
+/* ========================================= */
+QTableWidget {
+    background-color: #ffffff;
+    alternate-background-color: #f9f9f9; /* Зебра-ефект для рядків */
+    gridline-color: #e0e0e0;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    selection-background-color: #cce5ff; /* Легкий синій при виділенні рядка */
+    selection-color: #000000;
+}
+
+QHeaderView::section {
+    background-color: #f1f3f5;
+    color: #495057;
+    font-weight: bold;
+    border: none;
+    border-right: 1px solid #cccccc;
+    border-bottom: 1px solid #cccccc;
+    padding: 6px;
+}
+
+/* ========================================= */
+/* КНОПКИ (ЗАГАЛЬНИЙ СТИЛЬ)                  */
+/* ========================================= */
+QPushButton {
+    background-color: #e9ecef;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    padding: 6px 15px;
+    font-weight: bold;
+    color: #495057;
+}
+
+QPushButton:hover {
+    background-color: #dde2e6;
+}
+
+QPushButton:pressed {
+    background-color: #c0c6cc;
+}
+
+/* ========================================= */
+/* КОЛЬОРОВІ КНОПКИ (через ObjectName)       */
+/* ========================================= */
+QPushButton#btnAdd {
+    background-color: #28a745;
+    color: white;
+    border: none;
+}
+QPushButton#btnAdd:hover { background-color: #218838; }
+
+QPushButton#btnDelete {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+}
+QPushButton#btnDelete:hover { background-color: #c82333; }
+
+QPushButton#btnExport {
+    background-color: #007bff;
+    color: white;
+    border: none;
+}
+QPushButton#btnExport:hover { background-color: #0069d9; }
+
+/* ========================================= */
+/* АКТИВНИЙ СТАН (НАТИСНУТА КНОПКА ТИЖНЯ)    */
+/* ========================================= */
+QPushButton:checked {
+    background-color: #007bff; /* Синій колір для виділення */
+    color: white;
+    border: 1px solid #0056b3;
+}
